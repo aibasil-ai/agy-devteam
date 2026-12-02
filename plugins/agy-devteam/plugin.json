@@ -1,0 +1,12 @@
+{
+  "name": "agy-devteam",
+  "displayName": "DevTeam Agent Team",
+  "version": "1.0.0",
+  "description": "Cross-project 10-role software development agent team for Google Antigravity App (lead, planner, researcher, implementer, tester, reviewer, debugger, docs-writer, release, security).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/devteam 規劃並實作一個新功能，附測試與程式碼審查",
+    "請 devteam-reviewer 審查我目前的程式碼改動並依嚴重度列出問題",
+    "請 devteam-security 掃描專案中的安全漏洞、外洩密鑰與依賴風險"
+  ]
+}

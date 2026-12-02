@@ -1,0 +1,6 @@
+.venv/
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+.agy-devteam-manifest.sha256

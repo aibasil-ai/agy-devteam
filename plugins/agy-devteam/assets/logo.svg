@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer orchestration ring (inside 14..114 for ~10% margin) -->
+  <circle cx="64" cy="64" r="36" stroke="#64748B" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" />
+  <!-- Spokes from center hub to satellite nodes -->
+  <line x1="64" y1="64" x2="64" y2="24" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="64" x2="99" y2="44" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="64" x2="99" y2="84" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="64" x2="64" y2="104" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="64" x2="29" y2="84" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <line x1="64" y1="64" x2="29" y2="44" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" />
+  <!-- Satellite role nodes -->
+  <circle cx="64" cy="24" r="9" fill="#3B82F6" stroke="#0F172A" stroke-width="2.5" />
+  <circle cx="99" cy="44" r="9" fill="#22C55E" stroke="#0F172A" stroke-width="2.5" />
+  <circle cx="99" cy="84" r="9" fill="#EAB308" stroke="#0F172A" stroke-width="2.5" />
+  <circle cx="64" cy="104" r="9" fill="#A855F7" stroke="#0F172A" stroke-width="2.5" />
+  <circle cx="29" cy="84" r="9" fill="#14B8A6" stroke="#0F172A" stroke-width="2.5" />
+  <circle cx="29" cy="44" r="9" fill="#06B6D4" stroke="#0F172A" stroke-width="2.5" />
+  <!-- Central coordinator hub (lead) -->
+  <circle cx="64" cy="64" r="15" fill="#F59E0B" stroke="#0F172A" stroke-width="3" />
+  <circle cx="64" cy="64" r="5" fill="#0F172A" />
+</svg>
